@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { SEOHead } from "@/components/SEOHead";
 import { motion } from "framer-motion";
 import { Mail, Github, ExternalLink, Send } from "lucide-react";
 
@@ -17,6 +18,12 @@ const Contact = () => {
 
   return (
     <>
+      <SEOHead
+        title="Contact Haroon — Hire an AI Financial Analytics Developer"
+        description="Get in touch to build AI stock prediction systems, crypto forecasting tools, or financial dashboards. Available on Fiverr from $120 or via direct consultation."
+        canonical="/contact"
+        keywords="hire AI developer, contact AI financial analyst, book AI consultation, freelance ML developer"
+      />
       <Navbar />
       <main className="pt-16">
         <div className="py-16 px-6 text-center">
@@ -73,39 +80,15 @@ const Contact = () => {
                 <form onSubmit={handleSubmit} className="p-6 rounded-xl bg-surface shadow-depth space-y-4">
                   <div>
                     <label className="text-xs font-mono text-muted-foreground mb-1.5 block">Name</label>
-                    <input
-                      type="text"
-                      required
-                      maxLength={100}
-                      value={form.name}
-                      onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm"
-                      placeholder="Your name"
-                    />
+                    <input type="text" required maxLength={100} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm" placeholder="Your name" />
                   </div>
                   <div>
                     <label className="text-xs font-mono text-muted-foreground mb-1.5 block">Email</label>
-                    <input
-                      type="email"
-                      required
-                      maxLength={255}
-                      value={form.email}
-                      onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm"
-                      placeholder="your@email.com"
-                    />
+                    <input type="email" required maxLength={255} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm" placeholder="your@email.com" />
                   </div>
                   <div>
                     <label className="text-xs font-mono text-muted-foreground mb-1.5 block">Project Details</label>
-                    <textarea
-                      required
-                      maxLength={1000}
-                      rows={5}
-                      value={form.message}
-                      onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm resize-none"
-                      placeholder="Describe your project..."
-                    />
+                    <textarea required maxLength={1000} rows={5} value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full px-4 py-3 rounded-lg bg-background text-foreground placeholder:text-muted-foreground shadow-depth focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm resize-none" placeholder="Describe your project..." />
                   </div>
                   <button type="submit" className="w-full px-6 py-3 bg-primary text-primary-foreground font-bold rounded-lg hover:shadow-glow transition-all text-sm">
                     Send Message

@@ -2,9 +2,16 @@ import { Navbar } from "@/components/Navbar";
 import { ServicesSection } from "@/components/ServicesSection";
 import { CTASection } from "@/components/CTASection";
 import { Footer } from "@/components/Footer";
+import { SEOHead } from "@/components/SEOHead";
 
 const Services = () => (
   <>
+    <SEOHead
+      title="AI Financial Analytics Services — Stock Prediction, Crypto Forecasting, Dashboards"
+      description="Expert AI services: stock market prediction systems, crypto forecasting, financial dashboards, time series models, data automation. Starting at $120."
+      canonical="/services"
+      keywords="AI stock prediction service, hire AI developer, financial forecasting service, machine learning trading, crypto analysis tool, Python financial automation"
+    />
     <Navbar />
     <main className="pt-16">
       <div className="py-16 px-6 text-center">

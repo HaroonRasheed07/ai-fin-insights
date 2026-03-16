@@ -2,9 +2,16 @@ import { Navbar } from "@/components/Navbar";
 import { CaseStudiesSection } from "@/components/CaseStudiesSection";
 import { CTASection } from "@/components/CTASection";
 import { Footer } from "@/components/Footer";
+import { SEOHead } from "@/components/SEOHead";
 
 const CaseStudies = () => (
   <>
+    <SEOHead
+      title="AI Financial Analytics Case Studies — Real Results & ROI"
+      description="Detailed case studies: AI stock prediction with 94% accuracy, crypto sentiment engines, automated financial dashboards. Problem → Solution → Result."
+      canonical="/case-studies"
+      keywords="AI trading case study, stock prediction results, crypto forecasting accuracy, financial dashboard ROI, machine learning trading results"
+    />
     <Navbar />
     <main className="pt-16">
       <div className="py-16 px-6 text-center">

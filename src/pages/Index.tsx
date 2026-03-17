@@ -15,7 +15,7 @@ const homepageJsonLd = {
   name: "Haroon — AI Financial Analytics & Market Prediction",
   description: "I build AI-powered stock market prediction systems, crypto forecasting tools, and automated financial dashboards. Hire an expert AI developer starting at $120.",
   email: "haroonchoudhary2322@gmail.com",
-  url: "https://haroon.dev",
+  url: "https://ai-fin-insights.vercel.app",
   priceRange: "$120-$2000+",
   areaServed: "Worldwide",
   sameAs: [

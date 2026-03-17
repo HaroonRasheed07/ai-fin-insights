@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://haroon.dev/sitemap.xml
+Sitemap: https://ai-fin-insights.vercel.app/sitemap.xml

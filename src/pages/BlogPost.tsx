@@ -158,7 +158,7 @@ const BlogPost = () => {
     author: {
       "@type": "Person",
       name: "Haroon",
-      url: "https://haroon.dev",
+      url: "https://ai-fin-insights.vercel.app",
     },
     publisher: {
       "@type": "Person",

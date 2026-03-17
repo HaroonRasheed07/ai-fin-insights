@@ -17,7 +17,7 @@ export const SEOHead = ({
   type = "website",
   jsonLd,
 }: SEOHeadProps) => {
-  const baseUrl = "https://haroon.dev";
+  const baseUrl = "https://ai-fin-insights.vercel.app";
   const fullCanonical = canonical ? `${baseUrl}${canonical}` : baseUrl;
 
   return (
